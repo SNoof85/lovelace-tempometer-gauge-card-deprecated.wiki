@@ -1,4 +1,4 @@
-# Options
+# Card options
 
 | **Option** | **Type** | **Description** |
 |-|:-:|-|
