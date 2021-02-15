@@ -15,7 +15,7 @@ entity_min: your_sensor.attribute_min
 entity_max: your_sensor.attrubute_max
 ```
 
-Several methods are possible, here are few examples.
+To create such min and max sensor(s) several methods are possible, here are few examples.
 
 ## Home Assistant Statiscts Sensor
 You can use the [statistics sensor](https://www.home-assistant.io/integrations/statistics/) of Home Assistant.
