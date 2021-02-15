@@ -3,6 +3,18 @@
 The `entity_min` and `entity_max` options are here to display the maximum and minimum values that your entity reached in the past during a defined period.
 The card will not compute this magically, you must define some entities yourself in Home Assistant.
 
+You can track either the state of an entity with : 
+```
+entity_min: your_min_sensor
+entity_max: your_max_sensor
+```
+
+or you can track an attibute of an entity with : 
+```
+entity_min: your_sensor.attribute_min
+entity_max: your_sensor.attrubute_max
+```
+
 Several methods are possible, here are few examples.
 
 ## Home Assistant Statiscts Sensor
