@@ -9,7 +9,7 @@ entity_min: sensor.your_min_sensor
 entity_max: sensor.your_max_sensor
 ```
 
-or you can track an attibute of an entity with : 
+or you can track an attibute of an entity with (this is handy if you use statistics sensor): 
 ```
 entity_min: sensor.your_sensor.attribute_min
 entity_max: sensor.your_sensor.attribute_max
