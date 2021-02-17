@@ -5,14 +5,14 @@ The card will not compute this magically, you must define some entities yourself
 
 You can track either the state of an entity with : 
 ```
-entity_min: your_min_sensor
-entity_max: your_max_sensor
+entity_min: sensor.your_min_sensor
+entity_max: sensor.your_max_sensor
 ```
 
 or you can track an attibute of an entity with : 
 ```
-entity_min: your_sensor.attribute_min
-entity_max: your_sensor.attrubute_max
+entity_min: sensor.your_sensor.attribute_min
+entity_max: sensor.your_sensor.attribute_max
 ```
 
 To create such min and max sensor(s) several methods are possible, here are few examples.
